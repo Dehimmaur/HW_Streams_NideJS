@@ -36,6 +36,8 @@ async function compareFiles(firstFilePath, secondFilePath) {
 }
 
 
+
+
 const startTime = process.hrtime.bigint();
 compareFiles('a.bin', 'b.bin')
     .then(isEquals =>
